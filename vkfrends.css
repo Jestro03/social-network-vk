@@ -1,0 +1,558 @@
+/* Основные стили */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #edeef0;
+    font-family: 'Roboto', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+#window-wrapper {
+    width: 100%;
+}
+
+#header {
+    display: flex;
+    width: 98%;
+    height: 50px;
+    background-color: rgba(80, 114, 151, 1);
+    color: white;
+    border: 1px solid rgba(80, 114, 151, 1);
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+#find-stroke {
+    width: 209px;
+    height: 27px;
+    border-radius: 5px;
+    border: white;
+    border-radius: 1px;
+}
+
+#left-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#logo-text {
+    margin-right: 65px;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    line-height: 9px;
+}
+
+#logo-text1 {
+    color: rgba(80, 114, 151, 1);
+    background-color: white;
+    border-radius: 5px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-family: 'Roboto', sans-serif;
+}
+
+#right-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 30px;
+}
+
+#right-header a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.2s;
+    white-space: nowrap;
+    padding: 5px 8px;
+}
+
+#Box {
+    display: flex;
+    width: 100%;
+}
+
+#left-nav {
+    width: 10%;
+    padding: 10px 12px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    margin-left: 20px;
+}
+
+#left-nav a {
+    display: block;
+    font-size: 13px;
+    color: #2b587a;
+    padding: 6px 0;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#left-nav a:hover {
+    text-decoration: underline;
+}
+
+#line {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 10px 0;
+    width: 100%;
+}
+
+#main-container {
+    display: block;
+    width: 80%;
+    padding: 20px;
+}
+
+
+/* Блок заявок в друзья */
+
+.requests-block {
+    background-color: white;
+    border: 1px solid #d3d9de;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.requests-header {
+    padding: 12px 15px;
+    background-color: #fafbfc;
+    display: flex;
+    align-items: center;
+}
+
+.requests-title {
+    font-weight: bold;
+    color: #000000d0;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.requests-count {
+    color: #656565;
+    /* Серая цифра без фона */
+    font-size: 13px;
+    margin-right: auto;
+}
+
+.show-all-link {
+    color: #2a5885;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.show-all-link:hover {
+    text-decoration: underline;
+}
+
+.requests-divider {
+    height: 1px;
+    background-color: #e7e8ec;
+    width: 100%;
+}
+
+
+/* Карточка человека с заявкой */
+
+.request-person {
+    padding: 15px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.person-avatar {
+    margin-right: 15px;
+}
+
+.person-avatar img {
+    width: 70px;
+    height: 70px;
+    border-radius: 5%;
+    object-fit: cover;
+}
+
+.person-info {
+    flex: 1;
+}
+
+.person-name {
+    font-weight: bold;
+    color: #2a5885;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.person-mutual {
+    font-size: 13px;
+    color: #656565;
+    margin-bottom: 15px;
+}
+
+.person-mutual1 {
+    font-size: 13px;
+    color: #2a5885;
+    margin-bottom: 15px;
+}
+
+.request-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.add-friend-btn {
+    background-color: #5e81a8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+    min-width: 160px;
+}
+
+.keep-subscriber-btn {
+    background-color: white;
+    color: #2a5885;
+    border: 1px solid #d3d9de;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    min-width: 100px;
+}
+
+
+/* Блок всех друзей */
+
+.all-friends-block {
+    background-color: white;
+    border: 1px solid #d3d9de;
+    border-radius: 4px;
+    padding: 0;
+    overflow: hidden;
+}
+
+
+/* Заголовок с кнопкой */
+
+.friends-header-block {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #fafbfc;
+}
+
+.friends-title-section {
+    flex: 1;
+}
+
+
+/* Кнопки "Все друзья" и "Друзья онлайн" */
+
+.friends-buttons-row {
+    display: flex;
+    gap: 10px;
+}
+
+.friends-btn {
+    margin-left: 10px;
+    color: #706f6f;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 0;
+    position: relative;
+}
+
+.friends-btn.active {
+    color: #000000d0;
+}
+
+.friends-btn.active:after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #4a76a8;
+}
+
+.friends-btn-count {
+    color: #939393;
+    /* Серые цифры */
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.friends-btn.active .friends-btn-count {
+    color: #939393;
+}
+
+
+/* Кнопка "Найти друзей" */
+
+.find-friends-btn {
+    background-color: #5e81a8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+/* Поиск друзей */
+
+.search-friends-section {
+    padding: 15px;
+    background-color: white;
+}
+
+.search-input-container {
+    width: 100%;
+}
+
+.search-friends-input {
+    width: 96.4%;
+    padding: 10px 15px;
+    border: 1px solid #d3d9de;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #fafbfc;
+}
+
+.search-friends-input::placeholder {
+    color: #999;
+}
+
+
+/* Черта */
+
+.friends-divider {
+    height: 1px;
+    background-color: #e7e8ec;
+    width: 100%;
+}
+
+
+/* Список друзей */
+
+.friends-list-container {
+    padding: 0;
+}
+
+.friend-list-item {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e7e8ec;
+}
+
+.friend-list-item:last-child {
+    border-bottom: none;
+}
+
+.friend-list-avatar {
+    margin-right: 15px;
+}
+
+.friend-list-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5%;
+    object-fit: cover;
+}
+
+.friend-list-info {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.friend-list-name {
+    font-weight: bold;
+    color: #2a5885;
+    font-size: 14px;
+}
+
+.write-message-btn {
+    background-color: #5e81a8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.show-all-friends-item {
+    padding: 10px;
+    background-color: rgb(235, 238, 243);
+    color: rgba(80, 114, 151, 1);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.show-all-friends-btn {
+    padding: 10px 0;
+    background-color: rgb(235, 238, 243);
+    color: rgba(80, 114, 151, 1);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+/* Адаптивность */
+
+@media (max-width: 768px) {
+    #window-wrapper {
+        width: 100%;
+    }
+    #header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+    #left-header {
+        width: 100%;
+        justify-content: center;
+    }
+    #right-header {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    #Box {
+        flex-direction: column;
+    }
+    #left-nav {
+        width: 100%;
+        padding: 10px;
+    }
+    #nav-main {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    #left-nav a {
+        padding: 6px 10px;
+        border: 1px solid #dce1e6;
+        border-radius: 3px;
+        background-color: white;
+    }
+    #line {
+        display: none;
+    }
+    #main-container {
+        width: 100%;
+        padding: 10px;
+    }
+    .request-person {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .person-avatar {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    .request-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    .add-friend-btn,
+    .keep-subscriber-btn {
+        width: 100%;
+    }
+    .friends-header-block {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    .friends-buttons-row {
+        flex-direction: column;
+        width: 100%;
+        gap: 5px;
+    }
+    .friends-btn.active:after {
+        display: none;
+    }
+    .find-friends-btn {
+        align-self: flex-start;
+    }
+    .search-friends-section {
+        padding: 10px;
+    }
+    .friend-list-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .write-message-btn {
+        align-self: flex-start;
+    }
+}

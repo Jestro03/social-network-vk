@@ -1,0 +1,844 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+#window-wrapper {
+    width: 100%;
+}
+
+#header {
+    display: flex;
+    width: 98%;
+    height: 50px;
+    background-color: rgba(80, 114, 151, 1);
+    color: white;
+    border: 1px solid rgba(80, 114, 151, 1);
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    /* шрифт */
+    font-weight: 900;
+    /* жир текста */
+    font-size: 25px;
+    /* размер */
+}
+
+#find-stroke {
+    /* Задаёт размеры и скругление поля поиска */
+    width: 209px;
+    height: 27px;
+    border-radius: 5px;
+    border: white;
+    border-radius: 1px;
+}
+
+#left-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#logo-text {
+    margin-right: 65px;
+    /* Отступы по бокам от логотипа */
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    line-height: 9px;
+}
+
+#logo-text1 {
+    color: rgba(80, 114, 151, 1);
+    background-color: white;
+    border-radius: 5px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    /* Толщина шрифта */
+    font-family: 'Roboto', sans-serif;
+}
+
+#right-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 30px;
+}
+
+#right-header a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.2s;
+    white-space: nowrap;
+    padding: 5px 8px;
+}
+
+#Box {
+    /* контейнер для трех блоков */
+    display: flex;
+    width: 100%;
+}
+
+#left-nav {
+    width: 10%;
+    padding: 10px 12px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    margin-left: 20px;
+}
+
+#left-nav a {
+    display: block;
+    font-size: 13px;
+    color: #2b587a;
+    padding: 6px 0;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#left-nav a:hover {
+    text-decoration: underline;
+}
+
+#line {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 10px 0;
+    width: 100%;
+}
+
+#right {
+    width: 5%;
+}
+
+#main-container {
+    display: block;
+    width: 80%;
+    height: 882px;
+    border: 1px solid #dedfdf;
+}
+
+
+/* Профиль пользователя */
+
+#name {
+    background-color: #e9ecf1;
+    width: 100%;
+    height: 37px;
+}
+
+#name_t {
+    color: rgba(80, 114, 151, 1);
+    font-family: 'Roboto', sans-serif;
+    margin-left: 20px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    line-height: 37px;
+    font-size: 17px;
+}
+
+
+/* Основной контейнер профиля */
+
+#profile-container {
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+/* Верхняя часть профиля */
+
+#profile-top {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#profile-avatar {
+    width: 250px;
+    height: 353px;
+    background-color: #f0f0f0;
+    margin-top: 12px;
+    margin-left: 13px;
+}
+
+#profile-main-info {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+#profile-name-t {
+    color: rgba(80, 114, 151, 1);
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+    margin-top: 12px;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+#profile-chinese-text {
+    color: black;
+    margin-bottom: 0;
+    /* убираем отступ снизу */
+    margin-top: 0;
+    /* убираем отступ сверху */
+    font-size: 14px;
+    padding: 0;
+    /* убираем внутренние отступы */
+    line-height: 1;
+    /* убираем межстрочный интервал */
+}
+
+#section-divider {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 10px 0;
+    width: 98%;
+}
+
+
+/* Информация о профиле */
+
+#details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    /* делает 2 колонки */
+    gap: 10px 20px;
+    align-items: start;
+    /* выравнивание по верху */
+}
+
+#detail-l {
+    color: #666;
+    font-weight: normal;
+}
+
+#detail-v {
+    color: rgba(80, 114, 151, 1);
+    font-weight: normal;
+}
+
+#podrobno {
+    color: #2b587a;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 10px;
+    display: inline-block;
+    grid-column: 2;
+}
+
+#podrobno:hover {
+    text-decoration: underline;
+}
+
+
+/* Секция фотографий сбоку */
+
+#photos-section-side {
+    width: 98%;
+    flex-shrink: 0;
+    margin-top: 12px;
+}
+
+#photos-header-side {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #e9ecf1;
+    width: 100%;
+    height: 37px;
+}
+
+#photos-title-222 {
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    color: rgba(80, 114, 151, 1);
+}
+
+#VSE-photos-link-side {
+    color: rgb(175, 187, 202);
+    text-decoration: none;
+    font-size: 13px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+#all-photos-link-side:hover {
+    text-decoration: underline;
+}
+
+
+/* Сетка из 4 фотографий */
+
+#photos-grid-side {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.photo-item-side {
+    aspect-ratio: 1;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+    /* Рамка остается такой же */
+}
+
+.photo-item-side img {
+    width: 100%;
+    /* Уменьшаем ширину картинки */
+    height: 100%;
+    /* Уменьшаем высоту картинки */
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    top: 50%;
+    /* Центрируем */
+    left: 50%;
+    /* Центрируем */
+    transform: translate(-50%, -50%);
+    /* Точное центрирование */
+}
+
+
+/* Разделительная линия */
+
+#section-divider {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 20px 0;
+}
+
+
+/* Подписаться */
+
+#subscribe-button {
+    background-color: #4a76a8;
+    /* синий цвет */
+    color: white;
+    border: 10px solid rgb(239, 239, 239);
+    /* широкая серая обводка */
+    padding: 10px 0;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+#subscribe-button:hover {
+    background-color: #3a6698;
+}
+
+
+/* Подписчики */
+
+#subscribe-userr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    padding: 8px 0;
+    margin-left: 10px;
+}
+
+#subscribe-users {
+    color: #2b587a;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#subscribe-usersss {
+    color: #4885b4;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+
+/* Подарок */
+
+#gift-button-side {
+    background-color: rgb(235, 238, 243);
+    color: rgba(80, 114, 151, 1);
+    border: none;
+    padding: 8px 0;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    width: 250px;
+    height: 35px;
+    text-align: center;
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#gift-button-side:hover {
+    background-color: rgb(186, 198, 212);
+}
+
+
+/* Друзья */
+
+#friends-info-side {
+    width: 250px;
+    margin-top: 15px;
+    background-color: rgb(222, 229, 235);
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+
+#friends-header-side {
+    display: flex;
+}
+
+#friends-i-side {
+    width: 250px;
+    background-color: #f0f2f5;
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+
+#friends-h-side {
+    display: flex;
+}
+
+#friends-title-side {
+    color: #2b587a;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+}
+
+#friends-count-side {
+    color: #666;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+}
+
+
+/* 6 друзей */
+
+#friends-photos-side {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.friend-photo-item {
+    text-align: center;
+}
+
+.friend-photo-avatar {
+    width: 65px;
+    height: 65px;
+    background-color: #e0e0e0;
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.friend-photo-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.friend-photo-name {
+    font-size: 11px;
+    color: #2b587a;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.1;
+    margin-top: 4px;
+}
+
+
+/* Линия справа  #f0f2f5 */
+
+#friends-line {
+    position: relative;
+    margin-top: 20px;
+    /* отступ от кнопки "Отправить подарок" */
+    padding-right: 15px;
+    /* место для линии */
+}
+
+#friends-line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 305px;
+    width: 1px;
+    background-color: #f0f2f5;
+}
+
+
+/* 212 */
+
+#glav {
+    width: 98%;
+    flex-shrink: 0;
+    margin-top: 12px;
+}
+
+#photos-side {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #e9ecf1;
+    width: 100%;
+    height: 37px;
+}
+
+#photos-title-212 {
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    color: rgba(80, 114, 151, 1);
+}
+
+
+/* Контейнер поста */
+
+#post-container {
+    margin-top: 0;
+    padding: 0;
+    width: 87.5%;
+}
+
+
+/* Шапка поста с аватаркой */
+
+.post-header {
+    display: flex;
+    gap: 10px;
+    margin-left: 75px;
+    margin-top: -60px;
+    margin-bottom: 10px;
+    padding: 0;
+    align-items: flex-start;
+}
+
+.post-avatar {
+    width: 62px;
+    height: 63px;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.post-avatar img {
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center -45%;
+    transform: scale(1.8);
+    margin: 0;
+    padding: 0;
+}
+
+.post-author-info {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.post-author-name {
+    font-weight: bold;
+    color: rgba(80, 114, 151, 1);
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+
+/* Видео */
+
+.post-video {
+    margin: 0 0 0 74px;
+    width: 100%;
+    position: relative;
+}
+
+.post-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: cover;
+    /* Обрезает видео по краям */
+}
+
+.video-placeholder {
+    width: 422px;
+    height: 236px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Описание под видео */
+
+.post-content {
+    margin: 10px 0 0 72px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 420px;
+}
+
+.post-title {
+    color: rgba(80, 114, 151, 1);
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    max-width: 300px;
+}
+
+.post-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 120px;
+    /* Минимальная ширина для выравнивания */
+}
+
+.post-views {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    color: gray;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    /* Чтобы текст не переносился */
+}
+
+.post-stats {
+    margin: 10px 0 0 72px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    max-width: 420px;
+}
+
+.post-likes {
+    color: rgba(80, 114, 151, 1);
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.post-date {
+    color: gray;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+
+/* 100 комментов */
+
+.post-comments-link {
+    margin: 10px 0 0 72px;
+    padding: 0;
+}
+
+.post-comments-link a {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    color: #2a5885;
+    text-decoration: none;
+}
+
+
+/* Ссылка на комментарии */
+
+.post-comments-link {
+    background-color: rgb(232, 237, 240);
+    color: rgb(136, 143, 152);
+    border: none;
+    padding: 10px 0;
+    /* Увеличил padding сверху/снизу */
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 5px;
+    letter-spacing: 0.5px;
+    width: 420px;
+    height: 15px;
+    line-height: 15px;
+    /* Выравнивание текста по вертикали */
+    transition: all 0.2s ease;
+    /* Плавный переход для hover эффекта */
+}
+
+.post-comments-link a {
+    color: rgb(136, 143, 152);
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* Эффект при наведении */
+
+.post-comments-link:hover {
+    background-color: rgb(218, 225, 230);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+    /* Легкий подъем */
+}
+
+.post-comments-link:hover a {
+    color: rgb(120, 130, 140);
+    /* Темнее текст при наведении */
+}
+
+
+/* Медиа запрос */
+
+@media screen and (max-width: 1199px) and (min-width: 320px) {
+    /* максимальная и минимальная ширина */
+    #window-wrapper {
+        justify-content: center;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        /* все в одну колонну */
+        align-items: center;
+    }
+    #header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        padding: 15px 0;
+        margin-bottom: 30px;
+    }
+    #left-header {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    #logo-text {
+        margin: 0;
+        display: none;
+    }
+    #find-stroke {
+        width: 90%;
+        margin: 0 auto;
+        transition: 0.5s ease;
+    }
+    #find-stroke:hover {
+        width: 91%;
+        margin: 0 auto;
+        transition: 0.5s ease;
+    }
+    #right-header {
+        width: 100%;
+        justify-content: center;
+    }
+    #button1 {
+        margin: 0;
+    }
+    #button2 {
+        display: none;
+    }
+    h1 {
+        display: none;
+    }
+    /* Центрирование основной части */
+    #Box {
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    #left-nav,
+    #main-container,
+    #right-nav {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        min-height: 200px;
+        margin: 10px 0;
+    }
+    #left-nav {
+        margin-right: 0;
+    }
+    #right-nav {
+        margin-left: 0;
+    }
+    #footer {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        padding: 15px 0;
+        margin-top: 30px;
+    }
+}

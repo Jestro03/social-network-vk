@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вконтакте</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vkfrends.css">
+</head>
+
+<body>
+    <div id="window-wrapper">
+        <div id="header">
+            <div id="left-header">
+                <h1 id="logo-text1">В</h1>
+                <h1 id="logo-text">контакте</h1>
+                <input type="text" id="find-stroke" placeholder="  Поиск">
+            </div>
+            <div id="right-header">
+                <a href="#">люди</a>
+                <a href="#">сообщества</a>
+                <a href="#">игры</a>
+                <a href="#">музыка</a>
+                <a href="#">помощь</a>
+                <a href="#">выйти</a>
+            </div>
+        </div>
+
+        <div id="Box">
+            <div id="left-nav">
+                <div id="nav-main">
+                    <a href="vk.html">Моя Страница</a>
+                    <a href="vkfrends.html">Мои Друзья</a>
+                    <a href="vk2.html">Мои Сообщения</a>
+                    <a href="vkfoto.html">Мои Фотографии</a>
+                    <a href="https://vkvideo.ru/">Мои Видеозаписи</a>
+                    <a href="https://vk.com/audio">Мои Аудиозаписи</a>
+                    <a href="vksettings.html">Мои Настройки</a>
+                </div>
+                <hr id="line">
+                <div id="nav-main">
+                    <a href="#">Приложения</a>
+                    <a href="#">Документы</a>
+                </div>
+            </div>
+
+            <div id="main-container">
+                <!-- Блок заявок в друзья -->
+                <div class="requests-block">
+                    <div class="requests-header">
+                        <span class="requests-title">Заявки в друзья</span>
+                        <span class="requests-count">1290</span>
+                        <a href="#" class="show-all-link">Показать все</a>
+                    </div>
+
+                    <div class="requests-divider"></div>
+
+                    <!-- Карточка человека с заявкой -->
+                    <div class="request-person">
+                        <div class="person-avatar">
+                            <img src="mail.jpg" alt="Ivan Danilin">
+                        </div>
+                        <div class="person-info">
+                            <div class="person-name">Mail Ru</div>
+                            <span class="person-mutual">и ещё</span><span class="person-mutual1"> 339 общих друзей</span>
+
+                            <div class="request-buttons">
+                                <button class="add-friend-btn">Добавить в друзья</button>
+                                <button class="keep-subscriber-btn">Оставить в подписчиках</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Блок всех друзей -->
+                <div class="all-friends-block">
+                    <!-- Заголовок с кнопкой -->
+                    <div class="friends-header-block">
+                        <div class="friends-title-section">
+                            <!-- Кнопки "Все друзья" и "Друзья онлайн" -->
+                            <div class="friends-buttons-row">
+                                <a href="#" class="friends-btn active">
+                                    Все друзья
+                                    <span class="friends-btn-count">5270</span>
+                                </a>
+                                <a href="#" class="friends-btn">
+                                    Друзья онлайн
+                                    <span class="friends-btn-count">1206</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Кнопка "Найти друзей" -->
+                        <a href="#" class="find-friends-btn">Найти друзей</a>
+                    </div>
+
+                    <!-- Черта -->
+                    <div class="friends-divider"></div>
+
+                    <!-- Поиск друзей -->
+                    <div class="search-friends-section">
+                        <div class="search-input-container">
+                            <input type="text" class="search-friends-input" placeholder="Поиск друзей">
+                        </div>
+                    </div>
+
+                    <!-- Черта -->
+                    <div class="friends-divider"></div>
+
+                    <!-- Список друзей -->
+                    <div class="friends-list-container">
+                        <!-- Друг 1 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="nn.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Никита Ангений</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Друг 2 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="mark.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Марк Цукерберг</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Друг 3 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="s1mple.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Александр Костылёв</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Друг 4 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="gates.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Билл Гейтс</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Друг 5 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="nagiev.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Дмитрий Нагиев</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Друг 6 -->
+                        <div class="friend-list-item">
+                            <div class="friend-list-avatar">
+                                <img src="mask.jpg" alt="Аватар">
+                            </div>
+                            <div class="friend-list-info">
+                                <div class="friend-list-name">Илон Маск</div>
+                                <a href="#" class="write-message-btn">Написать сообщение</a>
+                            </div>
+                        </div>
+
+                        <!-- Кнопка "Показать всех друзей" -->
+                        <div class="show-all-friends-item">
+                            <button class="show-all-friends-btn">Показать всех друзей</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

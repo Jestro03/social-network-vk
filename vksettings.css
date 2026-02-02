@@ -1,0 +1,503 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* Основной контейнер */
+
+#Box {
+    display: flex;
+    min-height: 100vh;
+    position: relative;
+}
+
+
+/* Левая навигационная панель - обновлённый стиль */
+
+#left-nav {
+    width: 220px;
+    background: linear-gradient(135deg, #0f0c29cc, #302b63cc, #24243ecc);
+    padding: 30px 0;
+    min-height: 100vh;
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 5px 0 25px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    position: relative;
+}
+
+#nav-main {
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+#nav-main a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.nav-text {
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.photo-img {
+    width: 57px;
+    height: 65px;
+}
+
+#nav-main a:hover .nav-text {
+    text-shadow: 0 0 2px #fff, 0 0 4px #fff, 0 0 6px #fff, 0 0 10px #4169E1, 0 0 15px #4169E1, 0 0 20px #4169E1, 0 0 25px #4169E1;
+    transform: translateX(5px);
+}
+
+#nav-main a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+
+/* Эффект свечения при наведении */
+
+#nav-main a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transition: left 0.6s ease;
+}
+
+#nav-main a:hover::before {
+    left: 100%;
+}
+
+#line {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    margin: 25px 15px;
+    box-shadow: 0 0 10px rgba(100, 149, 237, 0.3);
+}
+
+
+/* Основное содержимое с красивым текстом */
+
+.main-content {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 40px 20px;
+}
+
+.text-wrapper {
+    margin-bottom: 60px;
+}
+
+.prefix {
+    display: block;
+    font-size: 1.8rem;
+    letter-spacing: 8px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 300;
+    animation: fadeIn 2s ease-out;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.name {
+    font-family: 'Playfair Display', serif;
+    font-size: 5.5rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.letter {
+    display: inline-block;
+    position: relative;
+    color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #6495ED, 0 0 20px #6495ED, 0 0 25px #6495ED, 0 0 30px #6495ED;
+    animation: float 3s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.1s);
+    transition: all 0.3s ease;
+}
+
+.space {
+    display: inline-block;
+    width: 30px;
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0);
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #6495ED, 0 0 20px #6495ED, 0 0 25px #6495ED, 0 0 30px #6495ED;
+    }
+    50% {
+        transform: translateY(-15px);
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #4169E1, 0 0 40px #4169E1, 0 0 50px #4169E1, 0 0 60px #4169E1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.name::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 10%;
+    width: 80%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #6495ED, #4169E1, #6495ED, transparent);
+    border-radius: 3px;
+    animation: lineGlow 4s ease-in-out infinite;
+    box-shadow: 0 0 5px #6495ED, 0 0 10px #4169E1, 0 0 15px #4169E1;
+}
+
+@keyframes lineGlow {
+    0%,
+    100% {
+        opacity: 0.8;
+        box-shadow: 0 0 5px #6495ED, 0 0 10px #4169E1, 0 0 15px #4169E1;
+    }
+    50% {
+        opacity: 1;
+        box-shadow: 0 0 10px #6495ED, 0 0 20px #4169E1, 0 0 30px #4169E1, 0 0 40px #4169E1;
+    }
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 30px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    animation: fadeIn 2.5s ease-out;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.decoration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(100, 149, 237, 0.3), transparent);
+    filter: blur(40px);
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.circle-1 {
+    width: 300px;
+    height: 300px;
+    top: 10%;
+    left: 10%;
+    animation: moveCircle1 20s infinite linear;
+}
+
+.circle-2 {
+    width: 200px;
+    height: 200px;
+    top: 60%;
+    right: 15%;
+    animation: moveCircle2 15s infinite linear reverse;
+}
+
+.circle-3 {
+    width: 150px;
+    height: 150px;
+    bottom: 20%;
+    left: 20%;
+    animation: moveCircle3 25s infinite linear;
+}
+
+.circle-4 {
+    width: 250px;
+    height: 250px;
+    top: 30%;
+    right: 5%;
+    animation: moveCircle4 18s infinite linear reverse;
+}
+
+@keyframes moveCircle1 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(100px, 50px) scale(1.1);
+    }
+    50% {
+        transform: translate(50px, 100px) scale(1);
+    }
+    75% {
+        transform: translate(-50px, 50px) scale(0.9);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+@keyframes moveCircle2 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(-80px, -30px) scale(1.1);
+    }
+    50% {
+        transform: translate(-30px, -80px) scale(1);
+    }
+    75% {
+        transform: translate(50px, -30px) scale(0.9);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+@keyframes moveCircle3 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(60px, -40px) scale(1.1);
+    }
+    50% {
+        transform: translate(-40px, 60px) scale(1);
+    }
+    75% {
+        transform: translate(40px, 40px) scale(0.9);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+@keyframes moveCircle4 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(-100px, 30px) scale(1.1);
+    }
+    50% {
+        transform: translate(30px, -100px) scale(1);
+    }
+    75% {
+        transform: translate(100px, 30px) scale(0.9);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 60px;
+    animation: fadeIn 3s ease-out;
+}
+
+.social-link {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-shadow: 0 0 5px #fff, 0 0 10px #6495ED;
+}
+
+.social-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.social-link:hover::before {
+    left: 100%;
+}
+
+.social-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 0 0 20px #6495ED, 0 0 30px #4169E1;
+    text-shadow: 0 0 10px #fff, 0 0 20px #4169E1;
+}
+
+.footer-text {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    animation: fadeIn 3.5s ease-out;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+#particles-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+
+/* Адаптивность */
+
+@media (max-width: 1024px) {
+    #left-nav {
+        width: 200px;
+    }
+    .name {
+        font-size: 4.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #Box {
+        flex-direction: column;
+    }
+    #left-nav {
+        width: 100%;
+        min-height: auto;
+        padding: 20px 0;
+        backdrop-filter: blur(15px);
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    #nav-main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    #nav-main a {
+        padding: 10px 15px;
+        margin-bottom: 0;
+    }
+    .nav-text {
+        font-size: 13px;
+    }
+    .name {
+        font-size: 3.5rem;
+    }
+    .prefix {
+        font-size: 1.3rem;
+        letter-spacing: 5px;
+    }
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    .social-links {
+        gap: 15px;
+    }
+    .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #left-nav {
+        padding: 15px 0;
+    }
+    #nav-main {
+        gap: 8px;
+    }
+    #nav-main a {
+        padding: 8px 12px;
+    }
+    .name {
+        font-size: 2.5rem;
+    }
+    .prefix {
+        font-size: 1rem;
+        letter-spacing: 3px;
+    }
+    .subtitle {
+        font-size: 1rem;
+    }
+    .letter {
+        animation-duration: 2.5s;
+    }
+    .nav-text {
+        text-shadow: 0 0 1px #fff, 0 0 2px #fff, 0 0 3px #6495ED, 0 0 5px #6495ED;
+    }
+}

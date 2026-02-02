@@ -1,0 +1,289 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+#window-wrapper {
+    width: 100%;
+}
+
+#header {
+    display: flex;
+    width: 98%;
+    height: 50px;
+    background-color: rgba(80, 114, 151, 1);
+    color: white;
+    border: 1px solid rgba(80, 114, 151, 1);
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    /* шрифт */
+    font-weight: 900;
+    /* жир текста */
+    font-size: 25px;
+    /* размер */
+}
+
+#find-stroke {
+    /* Задаёт размеры и скругление поля поиска */
+    width: 209px;
+    height: 27px;
+    border-radius: 5px;
+    border: white;
+    border-radius: 1px;
+}
+
+#left-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#logo-text {
+    margin-right: 65px;
+    /* Отступы по бокам от логотипа */
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    line-height: 9px;
+}
+
+#logo-text1 {
+    color: rgba(80, 114, 151, 1);
+    background-color: white;
+    border-radius: 5px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    /* Толщина шрифта */
+    font-family: 'Roboto', sans-serif;
+}
+
+#right-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 30px;
+}
+
+#right-header a {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.2s;
+    white-space: nowrap;
+    padding: 5px 8px;
+}
+
+#Box {
+    /* контейнер для трех блоков */
+    display: flex;
+    width: 100%;
+    min-height: 800px;
+}
+
+#left-nav {
+    width: 10%;
+    padding: 10px 12px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    margin-left: 20px;
+    background-color: #fafbfc;
+    border-radius: 5px;
+    height: fit-content;
+}
+
+#left-nav a {
+    display: block;
+    font-size: 13px;
+    color: #2b587a;
+    padding: 6px 0;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#left-nav a:hover {
+    text-decoration: underline;
+}
+
+#line {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 10px 0;
+    width: 100%;
+}
+
+
+/* Стили для блока фотографий */
+
+.photos-container {
+    width: 80%;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+.photos-header {
+    background-color: #fafbfc;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #e7e8ec;
+    margin-bottom: 20px;
+}
+
+.photos-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2b587a;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.photos-count {
+    color: #6d7885;
+    font-size: 13px;
+    margin-top: 5px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.photos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.photo-item {
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #fff;
+    border: 1px solid #e7e8ec;
+    transition: transform 0.2s;
+    font-family: 'Roboto', sans-serif;
+}
+
+.photo-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.photo-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-info {
+    padding: 10px;
+    background-color: #fafbfc;
+    font-size: 14px;
+    color: #2b587a;
+}
+
+.photo-date {
+    font-size: 12px;
+    color: #6d7885;
+    margin-top: 5px;
+}
+
+
+/* Медиа запрос */
+
+@media screen and (max-width: 1199px) and (min-width: 320px) {
+    /* максимальная и минимальная ширина */
+    #window-wrapper {
+        justify-content: center;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        /* все в одну колонну */
+        align-items: center;
+    }
+    #header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        padding: 15px 0;
+        margin-bottom: 30px;
+    }
+    #left-header {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    #logo-text {
+        margin: 0;
+        display: none;
+    }
+    #find-stroke {
+        width: 90%;
+        margin: 0 auto;
+        transition: 0.5s ease;
+    }
+    #find-stroke:hover {
+        width: 91%;
+        margin: 0 auto;
+        transition: 0.5s ease;
+    }
+    #right-header {
+        width: 100%;
+        justify-content: center;
+    }
+    h1 {
+        display: none;
+    }
+    /* Центрирование основной части */
+    #Box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    #left-nav {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        margin: 10px 0;
+        margin-right: 0;
+    }
+    .photos-container {
+        width: 100%;
+        max-width: 340px;
+        margin: 10px auto;
+        padding: 10px;
+    }
+    .photos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .photo-img {
+        height: 150px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .photos-grid {
+        grid-template-columns: 1fr;
+    }
+}
